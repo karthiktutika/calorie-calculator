@@ -1,0 +1,114 @@
+/* styles.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2&family=Playfair+Display+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+h2 {
+    font-family: 'Playfair Display SC', serif;
+    font-size: 30px;
+}
+
+h3 {
+    font-family: 'Baloo Bhaina 2', cursive;
+    font-size: 20px;
+}
+
+.main_container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    height: 100vh;
+    width: 100vw;
+    background-image: url('./bg.png');
+    background-size: cover;
+   
+}
+
+.input {
+    grid-column: 1;
+    grid-row: 1/5;
+}
+
+.display {
+    grid-column: 2;
+    grid-row: 1/5;
+    text-align: center;
+}
+
+.input_form {
+    display: grid;
+    height: 100%;
+    width: 100%;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr; /* Updated to accommodate new inputs */
+    text-align: center;
+}
+
+.image {
+    grid-row: 1;
+    width: 90%;
+    height: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+.image img {
+    object-fit: cover;
+    width: 100%;
+    max-height: 100%;
+    border-radius: 10px;
+}
+
+.form {
+    grid-row: 2/5; /* Updated to accommodate new inputs */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.form input, 
+.form select { /* Added to style input and select elements */
+    text-align: center;
+    border: none;
+    border-bottom: 2px solid black;
+    height: 40px;
+    font-size: 20px;
+    font-family: 'Roboto Slab', serif;
+    margin-bottom: 10px;
+}
+
+.input_form button {
+    background-color: #C9E3FF;
+    width: 60%;
+    text-decoration: none;
+    border: none;
+    padding: 10px; /* Added padding for better button appearance */
+}
+
+.form input:active,
+.form select:active { /* Updated to include select element */
+    border: none;
+}
+
+.submit {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.result {
+    grid-row: 2/3;
+    font-family: 'Baloo Bhaina 2', cursive;
+}
+
+.bottom_right {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
